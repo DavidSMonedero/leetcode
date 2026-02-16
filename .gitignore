@@ -1,0 +1,14 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Archivos compilados
+*.class
+
+# Playground local (tus pruebas)
+playground/
+
+# OS
+.DS_Store
+Thumbs.db
